@@ -2,6 +2,8 @@
 
 ### An Automated Reference-Guided Phylogenetic Analysis Pipeline (MUSCLE · trimAl · Gblocks · IQ-TREE2)
 <div align="justify">
+
+            
 PhyloTool is a fully automated, reference-guided phylogenetic analysis pipeline for **gene-family / probe-based sequence analysis**. Given a set of candidate sequences, the pipeline aligns them against a curated reference set through **eight iterative MUSCLE + trimAl refinement rounds**, concatenates reference and candidate alignments, applies **Gblocks** gap/divergence filtering, and infers the final phylogeny with **IQ-TREE2** (ModelFinder + bootstrap) — all from a single command.
 
 Developed and maintained by the **Evo Biology and Bioinformatics Research Group (EBBRG)**, University of Agriculture Faisalabad.
