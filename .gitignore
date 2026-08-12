@@ -1,0 +1,7 @@
+# PhyloTool — auxiliary files / logs
+*.log
+output*/
+*_output*.html
+
+# OS
+.DS_Store
